@@ -23,6 +23,8 @@ This project focuses on analyzing user and clickstream data to identify behavior
 3. Exploratory Data Analysis (EDA)
 4. Stakeholder-focused analysis
 
+Dataset is not included due to size limitations.
+
 ## Key Insights
 The analysis identifies important user behavior patterns, active user segments, and provides data-driven insights that can support business decision-making.
 
